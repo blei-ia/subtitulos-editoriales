@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+* - Subtitulado/
+*.mov
+.venv/
+ejemplo/demo.mp4
+demo/

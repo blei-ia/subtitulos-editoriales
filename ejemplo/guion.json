@@ -1,0 +1,197 @@
+{
+ "nombre": "Demo",
+ "video": "Original.mp4",
+ "idioma": "es",
+ "estilo": {
+  "acento": "#ECC894",
+  "escala": 1.0,
+  "zona_segura": true
+ },
+ "bloques": [
+  {
+   "tipo": "B1",
+   "entra": 0.4,
+   "sale": 0.88,
+   "lineas": [
+    {
+     "texto": "Tu video",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "tipo": "B2",
+   "entra": 0.88,
+   "sale": 2.4,
+   "lineas": [
+    {
+     "texto": "tiene un segundo",
+     "t": 0.88
+    },
+    {
+     "texto": "para quedarse",
+     "t": 1.52
+    }
+   ]
+  },
+  {
+   "tipo": "A1",
+   "entra": 2.4,
+   "sale": 3.64,
+   "lineas": [
+    {
+     "texto": "o para",
+     "t": 2.4
+    },
+    {
+     "texto": "perderse.",
+     "t": 2.84,
+     "color": "acento"
+    }
+   ]
+  },
+  {
+   "tipo": "A7",
+   "entra": 3.64,
+   "sale": 4.44,
+   "lineas": [
+    {
+     "texto": "Uno solo.",
+     "t": 3.64
+    }
+   ]
+  },
+  {
+   "tipo": "B1",
+   "entra": 4.44,
+   "sale": 4.9,
+   "lineas": [
+    {
+     "texto": "Por eso",
+     "t": 4.44
+    }
+   ]
+  },
+  {
+   "tipo": "A2",
+   "entra": 4.9,
+   "sale": 6.24,
+   "lineas": [
+    {
+     "texto": "cada",
+     "t": 4.9
+    },
+    {
+     "texto": "palabra importa:",
+     "t": 5.3,
+     "color": "acento"
+    }
+   ]
+  },
+  {
+   "tipo": "A6",
+   "entra": 6.24,
+   "sale": 8.4,
+   "lineas": [
+    {
+     "texto": "entra",
+     "t": 6.24
+    },
+    {
+     "texto": "a tiempo,",
+     "t": 6.66
+    },
+    {
+     "texto": "respira",
+     "t": 7.16
+    },
+    {
+     "texto": "y se va.",
+     "t": 7.62,
+     "color": "acento"
+    }
+   ]
+  },
+  {
+   "tipo": "A5",
+   "entra": 8.4,
+   "sale": 9.52,
+   "lineas": [
+    {
+     "texto": "Sin",
+     "t": 8.4
+    },
+    {
+     "texto": "prisa.",
+     "t": 8.78
+    }
+   ]
+  },
+  {
+   "tipo": "A3",
+   "entra": 9.52,
+   "sale": 11.36,
+   "lineas": [
+    {
+     "texto": "Con el",
+     "t": 9.52
+    },
+    {
+     "texto": "peso justo",
+     "t": 9.96
+    },
+    {
+     "texto": "en cada idea.",
+     "t": 10.48,
+     "color": "acento"
+    }
+   ]
+  },
+  {
+   "tipo": "B1",
+   "entra": 11.36,
+   "sale": 11.94,
+   "lineas": [
+    {
+     "texto": "Y cuando algo",
+     "t": 11.36
+    }
+   ]
+  },
+  {
+   "tipo": "A8",
+   "entra": 11.94,
+   "sale": 13.26,
+   "lineas": [
+    {
+     "texto": "vale mucho,",
+     "t": 11.94,
+     "color": "acento"
+    },
+    {
+     "texto": "se nota.",
+     "t": 12.48
+    }
+   ]
+  },
+  {
+   "tipo": "A4",
+   "entra": 13.26,
+   "sale": 14.88,
+   "lineas": [
+    {
+     "texto": "Sin",
+     "t": 13.26
+    },
+    {
+     "texto": "levantar",
+     "t": 13.64
+    },
+    {
+     "texto": "la voz.",
+     "t": 14.12
+    }
+   ]
+  }
+ ]
+}

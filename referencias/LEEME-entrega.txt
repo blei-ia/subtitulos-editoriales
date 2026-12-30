@@ -1,0 +1,37 @@
+{NOMBRE}
+{MEDIDAS}
+
+1 - VIDEO FINAL
+   El video ya subtitulado, listo para publicar.
+
+2 - PREMIERE
+   ABRIR EN PREMIERE.xml            La secuencia armada: video, audio y cada subtítulo en su propio clip.
+   Subtitulos.srt                   El texto y los tiempos, para corregir palabras dentro de Premiere.
+   Textos para After Effects.jsx    Cada línea como texto editable, con su animación.
+   Fuentes                          Montserrat. Instálala antes de abrir los archivos.
+   Medios                           Los videos que usa la secuencia. No los muevas ni los renombres.
+
+3 - GUION
+   guion.json     El texto, el diseño y los tiempos. El agente vuelve a exportar todo desde aquí.
+   tiempos.csv    La lista de subtítulos con segundos y cuadros.
+
+
+CÓMO EDITAR EN PREMIERE
+
+Mover o recortar un subtítulo
+   1. Archivo > Importar > ABRIR EN PREMIERE.xml. Abre la secuencia que aparece en el proyecto.
+   2. Cada subtítulo es un clip de la pista V2. Muévelo, córtalo o bórralo.
+   3. Para que dure más, estira su final: cada clip trae {COLA} s de reserva.
+   Si Premiere pide ubicar los medios, señala la carpeta Medios.
+
+Cambiar una palabra y conservar el diseño
+   Pídeselo al agente («en el bloque 12 cambia X por Y y vuelve a entregar»).
+   También sirve After Effects: Archivo > Secuencias de comandos > Ejecutar archivo, y elige el .jsx.
+
+Cambiar palabras sin salir de Premiere
+   Apaga la pista V2, importa Subtitulos.srt y arrástralo al inicio de la secuencia.
+   El texto queda editable, pero sin la animación ni el diseño.
+
+Si el XML no abre bien
+   Pon Medios/Original en V1 y Medios/Subtitulos completos.mov encima, los dos desde el segundo cero.
+   Esto también sirve en CapCut de escritorio, DaVinci Resolve y Final Cut.
